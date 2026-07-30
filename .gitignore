@@ -1,0 +1,127 @@
+# =========================
+# macOS
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# =========================
+# Xcode
+# =========================
+build/
+DerivedData/
+*.hmap
+*.ipa
+*.xcuserstate
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+
+# Xcode User Data
+xcuserdata/
+*.xcuserdatad/
+*.xcworkspace/xcuserdata/
+
+# =========================
+# Swift Package Manager
+# =========================
+.build/
+Packages/
+Package.resolved
+
+# Uncomment if you WANT to commit Package.resolved
+# !Package.resolved
+
+# =========================
+# CocoaPods
+# =========================
+Pods/
+
+# Uncomment if you DO want to commit Pods
+# !Pods/
+
+# =========================
+# Carthage
+# =========================
+Carthage/Build/
+
+# =========================
+# Fastlane
+# =========================
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output/
+
+# =========================
+# Firebase
+# =========================
+GoogleService-Info.plist
+
+# =========================
+# Code Signing
+# =========================
+*.p12
+*.mobileprovision
+*.cer
+
+# =========================
+# Archives
+# =========================
+*.xcarchive
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Temporary Files
+# =========================
+*.swp
+*.tmp
+*.temp
+
+# =========================
+# IDE
+# =========================
+.idea/
+.vscode/
+
+# =========================
+# Playground
+# =========================
+timeline.xctimeline
+playground.xcworkspace
+
+# =========================
+# Test Results
+# =========================
+*.xccovreport
+*.xccovarchive
+
+# =========================
+# Localization
+# =========================
+*.xliff
+
+# =========================
+# SwiftLint
+# =========================
+.swiftlint.yml.lock
+
+# =========================
+# Tuist
+# =========================
+Tuist/.build
+Tuist/Dependencies
+
+# =========================
+# Mint
+# =========================
+.mint/
+
+# =========================
+# Danger
+# =========================
+danger_output.md
