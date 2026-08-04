@@ -32,7 +32,8 @@ final class ExpenseListViewController: UIViewController {
         addConstraints()
         
         navigationItem.rightBarButtonItem = UIBarButtonItem(barButtonSystemItem: .add, target: self, action: #selector(onAddTapped))
-        
+        expenseTableView.rowHeight = UITableView.automaticDimension
+        expenseTableView.estimatedRowHeight = 100
         expenseTableView.dataSource = self
         expenseTableView.delegate = self
         
@@ -128,6 +129,7 @@ extension ExpenseListViewController: UITableViewDelegate {
         let delete  = UIContextualAction(style: .destructive, title: "Delete") { [weak self] _, _, completion in
             guard let self else { return }
             expenses.remove(at: indexPath.row)
+            saveExpense()
             expenseTableView.deleteRows(at: [indexPath], with: .automatic)
             expensesEmpty()
             completion(true)

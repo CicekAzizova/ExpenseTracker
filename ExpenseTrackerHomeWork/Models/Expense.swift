@@ -13,4 +13,9 @@ struct Expense: Codable {
     let category: String
     let amount: Double
     let createdAt: Date
+    
+    enum CodingKeys: String, CodingKey {
+        case id, title, category, amount
+        case createdAt = "created_at"
+    }
 }

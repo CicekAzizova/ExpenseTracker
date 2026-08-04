@@ -26,13 +26,14 @@ final class LoginView: UIView {
     
     private let passwordTextField: UITextField = {
         let tf = UITextField()
-        tf.placeholder = "Enter username"
+        tf.placeholder = "Enter password"
         tf.keyboardType = .default
         tf.leftView = UIView(frame: CGRect(x: 0, y: 0, width: 12, height: 0))
         tf.leftViewMode = .always
         tf.returnKeyType = .next
         tf.borderStyle = .roundedRect
         tf.layer.cornerRadius = 8
+        tf.isSecureTextEntry = true
         return tf
     }()
     

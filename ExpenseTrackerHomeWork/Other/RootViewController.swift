@@ -51,16 +51,7 @@ final class RootViewController: UIViewController {
             return
         }
         do {
-            if let savedUser = try keychain.readUserInfo() {
-                guard username == savedUser.username,
-                      pasword == savedUser.password else {
-                    showAlert(title: "Error", message: " Incorrect username or password.")
-                    return
-                }
-            }else {
-                try keychain.saveUserInfo(username: username, password: pasword)
-            }
-            
+            try keychain.saveUserInfo(username: username, password: pasword)
             let token = UUID().uuidString
             try keychain.saveToken(_token: token)
             showMainApp()
@@ -79,7 +70,7 @@ final class RootViewController: UIViewController {
         }
     }
     
-    private func replaceCurrentController(with controller: UIViewController) {
+    private func replaceCurrentController(with controller: UIViewController) {    
         currentController?.willMove(toParent: nil)
         currentController?.view.removeFromSuperview()
         currentController?.removeFromParent()
@@ -92,4 +83,6 @@ final class RootViewController: UIViewController {
         currentController = controller
         
     }
+    
+    
 }
